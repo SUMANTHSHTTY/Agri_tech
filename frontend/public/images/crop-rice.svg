@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" fill="none">
+  <defs>
+    <linearGradient id="bgRice" x1="0" y1="0" x2="480" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF9DB"/>
+      <stop offset="100%" stop-color="#F3EAC2"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#bgRice)"/>
+  <ellipse cx="240" cy="246" rx="150" ry="22" fill="#D8C894" opacity="0.55"/>
+  <path d="M135 235C140 165 168 110 210 65M175 235C180 155 208 98 248 55M218 235C225 160 252 108 292 68" stroke="#9C7A22" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#E6B800" stroke="#B8860B" stroke-width="1.5">
+    <ellipse cx="182" cy="96" rx="9" ry="5" transform="rotate(-35 182 96)"/>
+    <ellipse cx="196" cy="82" rx="9" ry="5" transform="rotate(-35 196 82)"/>
+    <ellipse cx="222" cy="88" rx="9" ry="5" transform="rotate(-35 222 88)"/>
+    <ellipse cx="236" cy="72" rx="9" ry="5" transform="rotate(-35 236 72)"/>
+    <ellipse cx="264" cy="98" rx="9" ry="5" transform="rotate(-35 264 98)"/>
+    <ellipse cx="278" cy="82" rx="9" ry="5" transform="rotate(-35 278 82)"/>
+  </g>
+  <path d="M185 180c0-25 110-25 110 0l14 55c0 18-138 18-138 0l14-55z" fill="#C9A26D"/>
+  <ellipse cx="240" cy="180" rx="55" ry="16" fill="#A67C46"/>
+  <ellipse cx="240" cy="180" rx="46" ry="12" fill="#FFFDF5"/>
+  <g fill="#F1EFE7">
+    <ellipse cx="220" cy="178" rx="5" ry="2.5" transform="rotate(15 220 178)"/>
+    <ellipse cx="240" cy="181" rx="5" ry="2.5" transform="rotate(-10 240 181)"/>
+    <ellipse cx="258" cy="178" rx="5" ry="2.5" transform="rotate(20 258 178)"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" fill="none">
+  <defs>
+    <linearGradient id="bgTurm" x1="0" y1="0" x2="480" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FED7AA"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#bgTurm)"/>
+  <ellipse cx="240" cy="245" rx="145" ry="20" fill="#DDA672" opacity="0.45"/>
+  <path d="M125 182c0-20 35-34 75-30 42 4 85-16 112-4 22 10 26 34 4 46-24 12-52 6-74 20-24 14-117 0-117-32z" fill="#D97706"/>
+  <path d="M168 206c18-16 56-16 92-12 34 4 74-6 88 12 12 16-12 34-44 32-36-2-64 8-102 4-24-2-48-22-34-36z" fill="#B45309"/>
+  <circle cx="318" cy="198" r="24" fill="#F59E0B"/>
+  <circle cx="318" cy="198" r="14" fill="#FBBF24"/>
+</svg>

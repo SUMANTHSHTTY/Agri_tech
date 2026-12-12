@@ -1,0 +1,102 @@
+[
+  {
+    "crop": "Tomato",
+    "category": "Vegetables",
+    "unit": "kg",
+    "mandiMin": 18,
+    "mandiModal": 24,
+    "mandiMax": 32,
+    "market": "Bengaluru APMC",
+    "trend": "stable"
+  },
+  {
+    "crop": "Onion",
+    "category": "Vegetables",
+    "unit": "kg",
+    "mandiMin": 22,
+    "mandiModal": 28,
+    "mandiMax": 36,
+    "market": "Hubballi APMC",
+    "trend": "rising"
+  },
+  {
+    "crop": "Potato",
+    "category": "Vegetables",
+    "unit": "kg",
+    "mandiMin": 16,
+    "mandiModal": 21,
+    "mandiMax": 27,
+    "market": "Hassan APMC",
+    "trend": "stable"
+  },
+  {
+    "crop": "Rice (Paddy)",
+    "category": "Grains",
+    "unit": "kg",
+    "mandiMin": 34,
+    "mandiModal": 42,
+    "mandiMax": 52,
+    "market": "Mandya APMC",
+    "trend": "stable"
+  },
+  {
+    "crop": "Wheat",
+    "category": "Grains",
+    "unit": "kg",
+    "mandiMin": 26,
+    "mandiModal": 31,
+    "mandiMax": 37,
+    "market": "Belagavi APMC",
+    "trend": "rising"
+  },
+  {
+    "crop": "Green Chilli",
+    "category": "Spices",
+    "unit": "kg",
+    "mandiMin": 38,
+    "mandiModal": 48,
+    "mandiMax": 60,
+    "market": "Guntur / Kolar Market",
+    "trend": "rising"
+  },
+  {
+    "crop": "Turmeric",
+    "category": "Spices",
+    "unit": "kg",
+    "mandiMin": 110,
+    "mandiModal": 135,
+    "mandiMax": 158,
+    "market": "Erode / Chamarajanagar",
+    "trend": "stable"
+  },
+  {
+    "crop": "Banana",
+    "category": "Fruits",
+    "unit": "kg",
+    "mandiMin": 24,
+    "mandiModal": 32,
+    "mandiMax": 42,
+    "market": "Mysuru APMC",
+    "trend": "falling"
+  },
+  {
+    "crop": "Groundnut",
+    "category": "Grains",
+    "unit": "kg",
+    "mandiMin": 62,
+    "mandiModal": 74,
+    "mandiMax": 86,
+    "market": "Tumakuru APMC",
+    "trend": "stable"
+  },
+  {
+    "crop": "Mango",
+    "category": "Fruits",
+    "unit": "kg",
+    "mandiMin": 55,
+    "mandiModal": 75,
+    "mandiMax": 110,
+    "market": "Ramanagara / Srinivaspur",
+    "trend": "rising"
+  }
+]

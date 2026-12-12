@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <rect width="400" height="260" fill="#E8F5E9"/>
+  <circle cx="200" cy="112" r="54" fill="#C8E6C9"/>
+  <path d="M200 144V92M200 116C200 97 218 82 237 84C236 105 220 120 200 116ZM200 124C200 105 182 90 163 92C164 113 180 128 200 124Z" stroke="#2E7D32" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="198" text-anchor="middle" fill="#1B5E20" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Fresh Farm Produce</text>
+  <text x="200" y="220" text-anchor="middle" fill="#4B5563" font-family="system-ui, sans-serif" font-size="13">AgriConnect Marketplace</text>
+</svg>

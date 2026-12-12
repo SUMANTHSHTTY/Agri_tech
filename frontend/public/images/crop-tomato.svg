@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" fill="none">
+  <defs>
+    <linearGradient id="bgTom" x1="0" y1="0" x2="480" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5F5"/>
+      <stop offset="100%" stop-color="#FFE3E3"/>
+    </linearGradient>
+    <radialGradient id="tomRed" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FF6B6B"/>
+      <stop offset="60%" stop-color="#E03131"/>
+      <stop offset="100%" stop-color="#A61E1E"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#bgTom)"/>
+  <ellipse cx="240" cy="242" rx="140" ry="22" fill="#E9B8B8" opacity="0.55"/>
+  <circle cx="170" cy="175" r="62" fill="url(#tomRed)"/>
+  <path d="M170 113c-10 12-28 8-32 2 14-6 22-14 32-24 10 10 18 18 32 24-4 6-22 10-32-2z" fill="#2B8A3E"/>
+  <ellipse cx="148" cy="150" rx="14" ry="8" transform="rotate(-25 148 150)" fill="#FFA8A8" opacity="0.55"/>
+  <circle cx="292" cy="162" r="70" fill="url(#tomRed)"/>
+  <path d="M292 92c-12 14-32 10-36 3 16-7 25-16 36-28 11 12 20 21 36 28-4 7-24 11-36-3z" fill="#2F9E44"/>
+  <ellipse cx="268" cy="134" rx="16" ry="9" transform="rotate(-25 268 134)" fill="#FFA8A8" opacity="0.55"/>
+  <circle cx="235" cy="202" r="46" fill="url(#tomRed)"/>
+  <path d="M235 156c-8 9-20 6-24 2 10-5 16-10 24-18 8 8 14 13 24 18-4 4-16 7-24-2z" fill="#2B8A3E"/>
+</svg>
