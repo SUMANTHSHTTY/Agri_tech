@@ -4,24 +4,31 @@ import { Globe, HeartHandshake, Leaf, ShieldCheck } from "lucide-react";
 export default function AboutUs() {
   return (
     <main className="container page-section">
-      <section className="page-header">
-        <div>
-          <h1>About AgriConnect AI</h1>
-          <p className="page-subtitle">
-            Empowering small-scale farmers with direct market access and multilingual AI guidance.
-          </p>
+      <section className="page-hero-banner">
+        <img
+          src="/images/photo-rice-wheat.jpg"
+          alt="Lush rice paddy and golden wheat fields across rural India"
+          className="page-hero-bg"
+        />
+        <div className="page-hero-scrim">
+          <div>
+            <h1>About AgriConnect AI</h1>
+            <p className="page-subtitle">
+              Empowering small-scale farmers with direct market access and multilingual AI guidance.
+            </p>
+          </div>
+          <Link to="/marketplace" className="btn btn-primary">
+            Explore Marketplace
+          </Link>
         </div>
-        <Link to="/marketplace" className="btn btn-primary">
-          Explore Marketplace
-        </Link>
       </section>
 
       <section className="two-col-grid" style={{ marginBottom: "36px" }}>
         <article className="card">
           <div className="media-frame">
             <img
-              src="/images/about-team.svg"
-              alt="AgriConnect AI agricultural and technology team collaborating in the field"
+              src="/images/photo-organic-farm.jpg"
+              alt="Sustainable organic agriculture crop beds with lush greenery"
               loading="lazy"
             />
           </div>
@@ -52,25 +59,25 @@ export default function AboutUs() {
 
       <section className="features-grid" style={{ paddingTop: 0 }}>
         <article className="card">
-          <HeartHandshake size={26} color="#2e7d32" />
+          <HeartHandshake size={26} color="currentColor" />
           <h3>Direct Farmer-Buyer Trust</h3>
           <p>Zero hidden commissions—farmers set fair rates and chat directly with buyers.</p>
         </article>
 
         <article className="card">
-          <Leaf size={26} color="#2e7d32" />
+          <Leaf size={26} color="currentColor" />
           <h3>Practical Crop Science</h3>
           <p>Gemini-powered leaf disease checks, fertilizer plans, and seasonal crop selection.</p>
         </article>
 
         <article className="card">
-          <Globe size={26} color="#2e7d32" />
+          <Globe size={26} color="currentColor" />
           <h3>Regional Languages</h3>
           <p>Supports Kannada, English, Hindi, and Telugu so every farmer feels at home.</p>
         </article>
 
         <article className="card">
-          <ShieldCheck size={26} color="#2e7d32" />
+          <ShieldCheck size={26} color="currentColor" />
           <h3>Honest &amp; Grounded Data</h3>
           <p>Market insights rely strictly on real platform listings and benchmark ranges.</p>
         </article>

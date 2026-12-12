@@ -1,7 +1,17 @@
 import { useState } from "react";
 import { MapPin, MessageCircle } from "lucide-react";
 
-const FALLBACK_CROP_IMAGE = "/images/crop-placeholder.svg";
+const FALLBACK_CROP_IMAGE = "/images/crop-placeholder.jpg";
+
+const LEGACY_SVG_TO_PHOTO = {
+  "/images/crop-tomato.svg": "/images/crop-tomato.jpg",
+  "/images/crop-rice.svg": "/images/crop-rice.jpg",
+  "/images/crop-onion.svg": "/images/crop-onion.jpg",
+  "/images/crop-chilli.svg": "/images/crop-chilli.jpg",
+  "/images/crop-banana.svg": "/images/crop-banana.jpg",
+  "/images/crop-turmeric.svg": "/images/crop-turmeric.jpg",
+  "/images/crop-placeholder.svg": FALLBACK_CROP_IMAGE,
+};
 
 export default function ProductCard({
   product,
@@ -11,7 +21,8 @@ export default function ProductCard({
   isOwner = false,
 }) {
   const [imgError, setImgError] = useState(false);
-  const displayImage = !imgError && product.imageUrl ? product.imageUrl : FALLBACK_CROP_IMAGE;
+  const rawUrl = LEGACY_SVG_TO_PHOTO[product.imageUrl] || product.imageUrl;
+  const displayImage = !imgError && rawUrl ? rawUrl : FALLBACK_CROP_IMAGE;
 
   return (
     <article className="product-card">
@@ -45,7 +56,7 @@ export default function ProductCard({
         </div>
 
         {product.description && (
-          <p style={{ fontSize: "0.9rem", color: "#4b5563" }}>{product.description}</p>
+          <p style={{ fontSize: "0.9rem", color: "var(--text-muted)" }}>{product.description}</p>
         )}
 
         <div className="product-actions">

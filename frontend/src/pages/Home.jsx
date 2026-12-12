@@ -56,12 +56,12 @@ export default function Home() {
                 <Link to="/register" className="btn btn-primary">
                   Get Started (Register)
                 </Link>
-                <Link to="/login" className="btn btn-outline" style={{ background: "#ffffff" }}>
+                <Link to="/login" className="btn btn-outline" style={{ background: "var(--warm-cream)" }}>
                   Login
                 </Link>
               </>
             )}
-            <Link to="/marketplace" className="btn btn-outline" style={{ background: "#ffffff" }}>
+            <Link to="/marketplace" className="btn btn-outline" style={{ background: "var(--warm-cream)" }}>
               Explore Marketplace
             </Link>
           </div>
@@ -110,6 +110,66 @@ export default function Home() {
           <article className="card">
             <div className="media-frame">
               <img
+                src="/images/photo-rice-wheat.jpg"
+                alt="Green rice paddy and golden wheat fields in rural India"
+                loading="lazy"
+              />
+            </div>
+            <h3>Rice &amp; Wheat Landscapes</h3>
+            <p>Seasonal grain planning and direct harvest connections across rural India.</p>
+          </article>
+
+          <article className="card">
+            <div className="media-frame">
+              <img
+                src="/images/photo-organic-farm.jpg"
+                alt="Organic agriculture beds with rich soil and healthy crops"
+                loading="lazy"
+              />
+            </div>
+            <h3>Organic Agriculture</h3>
+            <p>Sustainable soil nutrition, natural pest care, and AI-guided farm stewardship.</p>
+          </article>
+
+          <article className="card">
+            <div className="media-frame">
+              <img
+                src="/images/photo-vegetables.jpg"
+                alt="Freshly harvested organic vegetables and produce in woven baskets"
+                loading="lazy"
+              />
+            </div>
+            <h3>Fresh Farm Harvest</h3>
+            <p>Vine-ripened vegetables, fruits, and spices delivered directly from local farms.</p>
+          </article>
+
+          <article className="card">
+            <div className="media-frame">
+              <img
+                src="/images/photo-tractor.jpg"
+                alt="Indian farmer operating a modern tractor cultivating green agricultural fields"
+                loading="lazy"
+              />
+            </div>
+            <h3>Tractors &amp; Modern Cultivation</h3>
+            <p>Supporting village farmers with modern tools, soil care, and timely harvest planning.</p>
+          </article>
+
+          <article className="card">
+            <div className="media-frame">
+              <img
+                src="/images/photo-rural-market.jpg"
+                alt="Freshly harvested produce ready for bulk buyers and wholesale markets"
+                loading="lazy"
+              />
+            </div>
+            <h3>Village-to-Buyer Wholesale</h3>
+            <p>Connecting rural growers with bulk buyers, local retailers, and direct farm markets.</p>
+          </article>
+
+          <article className="card">
+            <div className="media-frame">
+              <img
                 src="/images/modern-agritech.jpg"
                 alt="Farmer using modern smart agriculture tablet beside drip-irrigated crops"
                 loading="lazy"
@@ -124,31 +184,31 @@ export default function Home() {
       {/* Feature Shortcuts */}
       <section className="features-grid">
         <Link to="/marketplace" className="card">
-          <ShoppingBasket size={26} color="#2e7d32" />
+          <ShoppingBasket size={26} color="currentColor" />
           <h3>Direct Marketplace</h3>
           <p>Farmers list fresh crops with photos and buyers connect without middlemen.</p>
         </Link>
 
         <Link to="/disease-detector" className="card">
-          <Leaf size={26} color="#2e7d32" />
+          <Leaf size={26} color="currentColor" />
           <h3>AI Disease &amp; Fertilizer Help</h3>
           <p>Upload crop leaf photos for diagnosis and tailored fertilizer schedules.</p>
         </Link>
 
         <Link to="/crop-recommendations" className="card">
-          <Compass size={26} color="#2e7d32" />
+          <Compass size={26} color="currentColor" />
           <h3>Smart Crop Planner</h3>
           <p>Discover suitable crops for your soil type, season, and water availability.</p>
         </Link>
 
         <Link to="/chatbot" className="card">
-          <MessageSquare size={26} color="#2e7d32" />
+          <MessageSquare size={26} color="currentColor" />
           <h3>Multilingual Assistant</h3>
           <p>Ask farming questions in English, Kannada, Hindi, or Telugu.</p>
         </Link>
 
         <Link to="/price-comparison" className="card">
-          <TrendingUp size={26} color="#2e7d32" />
+          <TrendingUp size={26} color="currentColor" />
           <h3>Price Comparison &amp; Market AI</h3>
           <p>Compare seller prices with reference market rates and ask the Market Assistant.</p>
         </Link>

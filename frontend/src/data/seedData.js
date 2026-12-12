@@ -41,7 +41,7 @@ export const SEED_PRODUCTS = [
     quantityKg: 450,
     location: "Mandya, Karnataka",
     description: "Farm-fresh organic Nati tomatoes harvested this morning. Grade A quality.",
-    imageUrl: "/images/crop-tomato.svg",
+    imageUrl: "/images/crop-tomato.jpg",
     createdAt: "2026-12-10T07:30:00.000Z",
   },
   {
@@ -54,7 +54,7 @@ export const SEED_PRODUCTS = [
     quantityKg: 1200,
     location: "Raichur, Karnataka",
     description: "Cleaned Sona Masoori paddy rice directly from farm storage, low moisture.",
-    imageUrl: "/images/crop-rice.svg",
+    imageUrl: "/images/crop-rice.jpg",
     createdAt: "2026-12-09T11:15:00.000Z",
   },
   {
@@ -67,7 +67,7 @@ export const SEED_PRODUCTS = [
     quantityKg: 800,
     location: "Hubballi, Karnataka",
     description: "Medium-large red onions, well cured and packed in 50 kg mesh bags.",
-    imageUrl: "/images/crop-onion.svg",
+    imageUrl: "/images/crop-onion.jpg",
     createdAt: "2026-12-11T09:00:00.000Z",
   },
   {
@@ -80,7 +80,7 @@ export const SEED_PRODUCTS = [
     quantityKg: 180,
     location: "Kolar, Karnataka",
     description: "Crisp dark-green spicy chillies, freshly picked and sorted.",
-    imageUrl: "/images/crop-chilli.svg",
+    imageUrl: "/images/crop-chilli.jpg",
     createdAt: "2026-12-11T15:20:00.000Z",
   },
   {
@@ -93,7 +93,7 @@ export const SEED_PRODUCTS = [
     quantityKg: 600,
     location: "Mysuru, Karnataka",
     description: "Naturally ripened Yelakki bananas, sweet taste and uniform bunches.",
-    imageUrl: "/images/crop-banana.svg",
+    imageUrl: "/images/crop-banana.jpg",
     createdAt: "2026-12-12T06:00:00.000Z",
   },
   {
@@ -106,7 +106,7 @@ export const SEED_PRODUCTS = [
     quantityKg: 300,
     location: "Chamarajanagar, Karnataka",
     description: "Sun-dried high-curcumin turmeric fingers ready for wholesale buyers.",
-    imageUrl: "/images/crop-turmeric.svg",
+    imageUrl: "/images/crop-turmeric.jpg",
     createdAt: "2026-12-08T14:40:00.000Z",
   },
 ];

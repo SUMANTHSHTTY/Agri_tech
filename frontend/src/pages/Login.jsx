@@ -43,7 +43,7 @@ export default function Login() {
   }
 
   return (
-    <main className="container">
+    <main className="auth-backdrop">
       <div className="form-card">
         <h1 style={{ color: "var(--primary-green-dark)", marginBottom: "6px" }}>Welcome Back</h1>
         <p className="page-subtitle" style={{ marginBottom: "20px" }}>

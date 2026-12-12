@@ -136,7 +136,7 @@ export default function FertilizerAssistant() {
             </div>
           ) : !result ? (
             <div style={{ textAlign: "center", padding: "36px 16px", color: "var(--text-muted)" }}>
-              <FlaskConical size={36} color="#2e7d32" />
+              <FlaskConical size={36} color="var(--forest-green)" />
               <h3 style={{ marginTop: "10px" }}>Fertilizer Plan</h3>
               <p>Enter your crop details to view NPK ratios, schedules, and organic alternatives.</p>
             </div>

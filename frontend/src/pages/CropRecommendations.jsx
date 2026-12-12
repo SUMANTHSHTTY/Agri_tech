@@ -162,7 +162,7 @@ export default function CropRecommendations() {
             </div>
           ) : !result ? (
             <div style={{ textAlign: "center", padding: "36px 16px", color: "var(--text-muted)" }}>
-              <Sprout size={38} color="#2e7d32" />
+              <Sprout size={38} color="var(--forest-green)" />
               <h3 style={{ marginTop: "10px" }}>Crop Suitability Plan</h3>
               <p>
                 Choose your soil, location, and season to see suitable crops and growing advice.

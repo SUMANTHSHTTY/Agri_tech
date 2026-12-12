@@ -5,8 +5,8 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="container footer-content">
-        <div style={{ display: "flex", alignItems: "center", gap: "8px", fontWeight: 600, color: "var(--primary-green-dark)" }}>
-          <Sprout size={18} />
+        <div className="footer-brand">
+          <Sprout size={19} />
           <span>AgriConnect AI — Direct Farm Marketplace &amp; Crop Intelligence</span>
         </div>
 

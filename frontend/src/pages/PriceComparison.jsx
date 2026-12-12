@@ -155,7 +155,7 @@ export default function PriceComparison() {
       <section className="card" style={{ marginBottom: "28px" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "12px", marginBottom: "12px" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-            <Bot size={24} color="#2e7d32" />
+            <Bot size={24} color="var(--forest-green)" />
             <div>
               <h2 style={{ margin: 0, color: "var(--primary-green-dark)", fontSize: "1.25rem" }}>
                 AI Market Assistant

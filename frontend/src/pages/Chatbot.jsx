@@ -192,8 +192,8 @@ export default function Chatbot() {
 
       <div className="ai-hero-strip">
         <img
-          src="/images/ai-assistant.jpg"
-          alt="AgriConnect AI Assistant emblem"
+          src="/images/farmers-working.jpg"
+          alt="Indian farmers inspecting healthy crops in the field"
           loading="lazy"
         />
         <div>

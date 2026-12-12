@@ -69,25 +69,25 @@ export default function DiseaseDetector() {
         <article className="card">
           <div className="media-frame" style={{ aspectRatio: "16 / 9" }}>
             <img
-              src="/images/disease-example-healthy.svg"
-              alt="Example of a healthy green plant leaf without spots"
+              src="/images/photo-organic-farm.jpg"
+              alt="Healthy vibrant green organic crop foliage growing in sunlight"
               loading="lazy"
             />
           </div>
-          <h4>Healthy Leaf Reference</h4>
-          <p>Uniform green color without dark spots, curling, or powdery patches.</p>
+          <h4>Healthy Crop Foliage Reference</h4>
+          <p>Uniform deep green leaves without dark lesions, curling, or powdery patches.</p>
         </article>
 
         <article className="card">
           <div className="media-frame" style={{ aspectRatio: "16 / 9" }}>
             <img
-              src="/images/disease-example-leafspot.svg"
-              alt="Example of a plant leaf showing circular brown leaf spot symptoms"
+              src="/images/farmers-working.jpg"
+              alt="Farmers inspecting crop leaves closely in daylight"
               loading="lazy"
             />
           </div>
-          <h4>Early Leaf Spot Example</h4>
-          <p>Take close-up photos in daylight showing spots or discoloration clearly.</p>
+          <h4>Daylight Leaf Inspection Tip</h4>
+          <p>Take close-up photos in natural daylight showing spots or discoloration clearly.</p>
         </article>
       </section>
 
@@ -141,7 +141,7 @@ export default function DiseaseDetector() {
             </div>
           ) : !result ? (
             <div style={{ textAlign: "center", padding: "36px 16px", color: "var(--text-muted)" }}>
-              <Leaf size={36} color="#2e7d32" />
+              <Leaf size={36} color="var(--forest-green)" />
               <h3 style={{ marginTop: "10px" }}>Diagnosis Results</h3>
               <p>Upload a leaf photo and click &quot;Detect Disease&quot; to see AI recommendations.</p>
             </div>
